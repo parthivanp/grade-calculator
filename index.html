@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Grade Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="home-section">
+      <div class="container">
+        <h1><i class="fas fa-graduation-cap"></i> Simple Grade Calculator</h1>
+        <p class="subtitle">
+          Calculate your overall grade based on marks from 5 subjects.
+        </p>
+      </div>
+    </header>
+
+    <main class="main-section">
+      <div class="container">
+        <section class="instructions">
+          <h2>How to Use</h2>
+          <ul>
+            <li>Click the Calculate Grade button below.</li>
+            <li>
+              Enter marks (0-100) for each of your 5 subjects when prompted.
+            </li>
+            <li>Get instant total, average, and letter grade (A+ to F).</li>
+          </ul>
+        </section>
+
+        <div class="calculator">
+          <button id="calculateBtn" class="btn-primary">
+            <i class="fas fa-calculator"></i> Calculate Grade
+          </button>
+          <div id="result" class="result-card hidden">
+            <h3>Your Results</h3>
+            <div class="result-details"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Parthivanp-Simple Grade Calculator</p>
+        <div class="footer-links">
+          <a href="#home" class="fab fa-linkedin"></a>
+          <a href="#home" class="fab fa-twitter"></a>
+          <a href="#home" class="fab fa-instagram"></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
